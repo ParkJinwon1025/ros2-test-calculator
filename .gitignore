@@ -1,0 +1,12 @@
+# ROS2 빌드 파일 제외
+build/
+install/
+log/
+
+# VSCode, JetBrains IDE 파일
+.vscode/
+.idea/
+
+# Python 캐시
+__pycache__/
+*.pyc

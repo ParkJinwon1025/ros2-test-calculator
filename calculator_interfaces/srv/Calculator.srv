@@ -1,0 +1,9 @@
+# Request
+string operation 
+float64 a
+float64 b
+---
+# Response
+float64 result
+bool success
+string message
